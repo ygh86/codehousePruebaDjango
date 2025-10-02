@@ -2,10 +2,9 @@
 
 ## Playground Final Project: Blog de Eventos
 Este proyecto implementa todos los requisitos base de la consigna:
-
-Modelo Principal: `Evento` (título, subtítulo, contenido enriquecido (CKEditor), imagen, fecha).
-Autenticación: Vistas de Login, Registro, Logout y Perfil.
-Vistas: Uso de mínimo 2 CBV y Mixins para gestión del Blog.
+- Modelos: `Evento` (modelo principal), `Ubicacion`, `Profile`.
+- Autenticación: Vistas de Login, Registro, Logout y Perfil.
+- Vistas: Uso de mínimo 2 CBV y Mixins para gestión del Blog.
 
 ### Tecnologías Aplicadas
 - Python 3
@@ -20,7 +19,8 @@ Vistas: Uso de mínimo 2 CBV y Mixins para gestión del Blog.
 # Proyecto Final – Blog/Eventos en Django
 
 ## Descripción
-Aplicación web desarrollada en **Python/Django** como proyecto final.  
+Aplicación web desarrollada en **Python/Django** como proyecto final. 
+
 La app permite a los usuarios registrarse, iniciar sesión, crear y administrar eventos (con título, descripción enriquecida, imagen y fechas), así como editar su perfil personal.
 
 ## Funcionalidades principales
@@ -97,10 +97,9 @@ http://127.0.0.1:8000/
 ```
 
 ## Usuario de prueba
-Podés registrarte directamente en /accounts/signup/ O usar el admin en /admin/ para crear usuarios.
+Para registrarte ingresar directamente en `/accounts/registro/` O usar el admin en `/admin/` para crear usuarios.
 
 ## Video de demostración
-👉 Enlace al video (YouTube/Drive)
 
 ## Licencia
 Proyecto académico – uso educativo.
