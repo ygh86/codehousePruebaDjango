@@ -50,6 +50,7 @@ La app permite a los usuarios registrarse, iniciar sesión, crear y administrar 
 - **Bootstrap 5** (para estilos en templates)
 
 ## Estructura del proyecto
+```
 proyecto_final/
 ├── accounts/ # Gestión de usuarios, perfiles, login/register
 ├── blogeventos/ # App principal: eventos (modelo Evento)
@@ -59,7 +60,7 @@ proyecto_final/
 ├── db.sqlite3 # Base de datos local
 ├── requirements.txt
 └── README.md
-
+```
 
 ## Instalación y ejecución
 1. Clonar el repositorio:
